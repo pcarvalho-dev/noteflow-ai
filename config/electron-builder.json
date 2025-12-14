@@ -1,0 +1,70 @@
+{
+  "appId": "com.noteflowai.app",
+  "productName": "NoteFlow AI",
+  "copyright": "Copyright © 2025 Pablo",
+  "directories": {
+    "output": "dist-packages",
+    "buildResources": "resources"
+  },
+  "files": [
+    "package.json",
+    "dist/main/**/*",
+    "dist/preload/**/*",
+    "dist/renderer/**/*",
+    "node_modules/**/*",
+    "!node_modules/**/*.{ts,map}",
+    "!node_modules/**/tsconfig.json",
+    "!**/*.{ts,tsx}",
+    "!**/tsconfig*.json"
+  ],
+  "extraResources": [],
+  "asarUnpack": [
+    "node_modules/electron-store",
+    "node_modules/chokidar",
+    "node_modules/gray-matter"
+  ],
+  "linux": {
+    "target": ["deb", "AppImage"],
+    "category": "Utility",
+    "icon": "resources/icons/icon.png",
+    "maintainer": "Pablo",
+    "desktop": {
+      "Name": "NoteFlow AI",
+      "Comment": "Intelligent note-taking application with AI-powered organization",
+      "Categories": "Utility;Office;",
+      "Keywords": "notes;markdown;ai;organization;"
+    }
+  },
+  "deb": {
+    "depends": ["libgtk-3-0", "libnotify4", "libnss3", "libxss1", "libxtst6", "xdg-utils", "libatspi2.0-0", "libsecret-1-0"]
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "resources/icons/icon.ico",
+    "publisherName": "Pablo",
+    "verifyUpdateCodeSignature": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "NoteFlow AI",
+    "installerIcon": "resources/icons/icon.ico",
+    "uninstallerIcon": "resources/icons/icon.ico",
+    "installerHeaderIcon": "resources/icons/icon.ico",
+    "deleteAppDataOnUninstall": false
+  },
+  "portable": {
+    "artifactName": "NoteFlowAI-${version}-portable.exe"
+  }
+}

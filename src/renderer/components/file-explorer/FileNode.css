@@ -1,0 +1,41 @@
+.file-node {
+  user-select: none;
+}
+
+.file-node-content {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+  font-size: 14px;
+}
+
+.file-node-content:hover {
+  background-color: var(--accent-primary);
+  color: white;
+}
+
+.file-node-content.selected {
+  background-color: var(--accent-primary);
+  color: white;
+}
+
+.folder-icon,
+.file-icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.file-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-node-children {
+  margin-left: 16px;
+  padding-left: 4px;
+  border-left: 1px solid var(--border-color);
+}

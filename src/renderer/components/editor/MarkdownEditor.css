@@ -1,0 +1,81 @@
+.markdown-editor {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  font-family: 'Fira Code', 'Consolas', 'Monaco', monospace;
+}
+
+.markdown-editor .cm-editor {
+  height: 100%;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.markdown-editor .cm-scroller {
+  overflow: auto;
+  font-family: inherit;
+}
+
+.markdown-editor .cm-content {
+  padding: 24px;
+  caret-color: var(--accent-primary);
+}
+
+.markdown-editor .cm-line {
+  padding: 0 4px;
+}
+
+/* Markdown specific styling */
+.markdown-editor .cm-header-1 {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.markdown-editor .cm-header-2 {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.markdown-editor .cm-header-3 {
+  font-size: 1.25em;
+  font-weight: bold;
+}
+
+.markdown-editor .cm-strong {
+  font-weight: bold;
+}
+
+.markdown-editor .cm-em {
+  font-style: italic;
+}
+
+.markdown-editor .cm-link {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
+.markdown-editor .cm-code {
+  background-color: var(--bg-secondary);
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Fira Code', monospace;
+}
+
+/* Light theme adjustments */
+[data-theme="light"] .markdown-editor .cm-editor {
+  background-color: var(--editor-bg);
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .markdown-editor .cm-gutters {
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border-color);
+}
+
+[data-theme="light"] .markdown-editor .cm-activeLineGutter {
+  background-color: var(--bg-primary);
+}
+
+[data-theme="light"] .markdown-editor .cm-activeLine {
+  background-color: rgba(0, 0, 0, 0.05);
+}

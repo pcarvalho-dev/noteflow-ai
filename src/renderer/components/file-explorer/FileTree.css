@@ -1,0 +1,21 @@
+.file-tree {
+  padding: 8px 4px;
+  overflow-y: auto;
+  height: 100%;
+}
+
+.file-tree-empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.file-tree-empty p {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.file-tree-hint {
+  font-size: 12px;
+  font-style: italic;
+}

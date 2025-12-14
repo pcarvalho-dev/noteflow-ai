@@ -1,0 +1,39 @@
+.app-layout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.right-panel-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.right-panel-content > * {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.right-panel-content > *:last-child {
+  border-bottom: none;
+}
+
+/* Ensure panels take full width when in container */
+.right-panel-content .metadata-panel,
+.right-panel-content .ai-panel {
+  width: 100%;
+  height: 100%;
+}
